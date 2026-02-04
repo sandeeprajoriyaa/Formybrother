@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mahashivratri Surprise</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#cfd9df,#e2ebf0);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.2);
+    width:320px;
+    text-align:center;
+}
+
+h2{
+    color:#4b6584;
+}
+
+button{
+    padding:12px 22px;
+    margin:10px;
+    border:none;
+    border-radius:25px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.yes{
+    background:#4b7bec;
+    color:white;
+}
+
+.no{
+    background:#d1d8e0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card" id="page1">
+    <h2>💌 Can you open this, brother? 💌</h2>
+    <br>
+    <button class="yes" onclick="openBlessing()">Yes 😊</button>
+    <button class="no">No 🙈</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="card" id="page2" style="display:none;">
+    <h2>🕉️ Happy Mahashivratri 🕉️</h2>
+    <p>
+        <b>Happy Mahashivratri in advance, brother 🌸</b><br><br>
+        Bhagwan Shiv aapko hamesha khush rakhein,<br>
+        aapke jeevan me shanti, sehat aur safalta laayein 🙏<br><br>
+        Aap hamesha aage badhte raho 🚩<br>
+        Shiv ji ki kripa sada aap par bani rahe ✨
+    </p>
+</div>
+
+<script>
+function openBlessing(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+</script>
+
+</body>
+</html>
